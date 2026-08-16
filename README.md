@@ -1,4 +1,5 @@
-To run the chatbot Install the package called ollama 
+To run the chatbot Install the package called "ollama"
+
 pip install ollama 
 
 And then run it using terminal
